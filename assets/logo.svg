@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="192" height="192" viewBox="0 0 192 192">
+<rect width="192" height="192" rx="28" fill="#3d3830"/>
+<g transform="rotate(-3 96 96)">
+<rect x="34" y="26" width="124" height="140" fill="#f7f1de"/>
+<rect x="92" y="26" width="8" height="140" fill="#e3d7b8"/>
+<text x="96" y="56" text-anchor="middle" font-family="Georgia,serif" font-size="19" font-weight="bold" fill="#1d1a14">O BRIEFING</text>
+<line x1="46" y1="66" x2="146" y2="66" stroke="#1d1a14" stroke-width="3"/>
+<g stroke="#8a7f63" stroke-width="4"><line x1="46" y1="84" x2="86" y2="84"/><line x1="46" y1="98" x2="86" y2="98"/><line x1="46" y1="112" x2="86" y2="112"/><line x1="46" y1="126" x2="74" y2="126"/><line x1="106" y1="84" x2="146" y2="84"/><line x1="106" y1="98" x2="146" y2="98"/><line x1="106" y1="112" x2="146" y2="112"/><line x1="106" y1="126" x2="134" y2="126"/></g>
+</g>
+<circle cx="148" cy="150" r="19" fill="#8c2f1b"/><text x="148" y="157" text-anchor="middle" font-family="Georgia,serif" font-size="15" font-weight="bold" fill="#f7f1de">540</text>
+</svg>
