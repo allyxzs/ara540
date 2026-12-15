@@ -1,0 +1,47 @@
+titulo: Prefeitura anuncia novo parque linear às margens do rio
+fonte: Jornal da Cidade
+data: 2026-12-14
+tema: cidade
+texto: A prefeitura anunciou nesta segunda-feira o projeto do parque linear às margens do rio, com ciclovia, quadras e área de preservação. A obra deve começar em março e empregar cerca de duzentas pessoas da região. Moradores do bairro pediam o parque há mais de dez anos. O projeto prevê ainda a recuperação da mata ciliar e dois pontos de observação de aves.
+---
+titulo: Novo parque linear às margens do rio é anunciado pela prefeitura
+fonte: Portal do Bairro
+data: 2026-12-14
+tema: cidade
+texto: A prefeitura anunciou o projeto do parque linear às margens do rio, com ciclovia, quadras e área de preservação. A obra começa em março e deve empregar duzentas pessoas. Moradores pediam o parque há dez anos e comemoraram o anúncio.
+---
+titulo: Você não vai acreditar no que aconteceu com o preço do café!!!
+fonte: Clique Fácil
+data: 2026-12-15
+tema: economia
+texto: O preço do café subiu de novo. Veja.
+---
+titulo: Safra de café deve crescer 8% com chuvas regulares, estima cooperativa
+fonte: Agência Campo
+data: 2026-12-13
+tema: economia
+texto: A cooperativa de cafeicultores estima crescimento de 8% na próxima safra de café, graças às chuvas regulares e à renovação dos cafezais. O preço pago ao produtor subiu pelo terceiro mês seguido. Técnicos recomendam atenção ao manejo da água nos meses secos. A exportação deve acompanhar o ritmo da colheita.
+---
+titulo: Biblioteca municipal amplia horário e abre clube de leitura aos sábados
+fonte: Jornal da Cidade
+data: 2026-12-12
+tema: cultura
+texto: A biblioteca municipal passará a funcionar também aos sábados, das nove às dezoito horas. O novo clube de leitura estreia com romances brasileiros contemporâneos. A direção espera dobrar o número de empréstimos no primeiro semestre. Inscrições gratuitas podem ser feitas na recepção ou pelo telefone da biblioteca.
+---
+titulo: Time da casa vence por dois a zero e assume a liderança do campeonato
+fonte: Esporte Total
+data: 2026-12-14
+tema: esporte
+texto: Com dois gols no segundo tempo, o time da casa venceu por dois a zero e assumiu a liderança do campeonato regional. O goleiro fez três defesas decisivas. A torcida lotou o estádio municipal pela primeira vez no ano. O próximo jogo é fora de casa, no domingo.
+---
+titulo: Pesquisadores mapeiam nascentes e propõem corredores de mata nativa
+fonte: Revista Ambiente
+data: 2026-12-10
+tema: meio ambiente
+texto: Pesquisadores da universidade mapearam quarenta e duas nascentes na bacia do rio e propõem corredores de mata nativa ligando os fragmentos florestais. O estudo levou três anos e envolveu escolas da região. Os corredores ajudariam a proteger a água e a circulação de animais silvestres. O relatório completo foi entregue à prefeitura.
+---
+titulo: Feira de produtores locais ganha banca de queijos artesanais
+fonte: Portal do Bairro
+data: 2026-12-11
+tema: cidade
+texto: A feira de produtores locais, que acontece aos sábados na praça central, ganhou uma banca de queijos artesanais de três sítios da região. Os produtores também vendem mel, ovos caipiras e hortaliças sem agrotóxicos. A feira completa cinco anos no mês que vem.
